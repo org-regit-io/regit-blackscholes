@@ -27,7 +27,7 @@ wide = { version = "1.5", optional = true }
 [dev-dependencies]
 criterion = { version = "0.8", features = ["html_reports"] }
 proptest  = "1.11"
-approx    = "0.5"
+approx    = "0.7"
 
 [[bench]]
 name    = "blackscholes"
